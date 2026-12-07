@@ -26,7 +26,7 @@ Ich beschäftige mich mit **Technischer Kommunikation, Digitalisierung und Proze
 
 
 - **[Interaktive Reisedaten-Visualisierung](https://alina-shynkarenko.github.io/Interaktive-personalisierte-Reisedaten-Visualisierung/)** (Masterarbeit): Web-Prototyp mit Karte, Diagrammen und Filtern zur Reflexion der eigenen Mobilität (Mapbox GL JS, Plotly.js), evaluiert mit 6 Teilnehmenden
-- **[Bamberg klingt bunt](https://github.com/alina-shynkarenko/Bamberg_klingt_bunt)**: Storytelling-Projekt, das die Vielfalt der Bamberger Bevölkerung durch Farbe und Klang erlebbar macht (D3.js, Tone.js)
+- **[Bamberg klingt bunt](https://alina-shynkarenko.github.io/Bamberg_klingt_bunt/)**: Storytelling-Projekt, das die Vielfalt der Bamberger Bevölkerung durch Farbe und Klang erlebbar macht (D3.js, Tone.js)
 - **[City Playing Board – 3D-Icons & Soundeffekte](https://github.com/alina-shynkarenko/City-Playing-Board-3D-Icons)**: eigene 3D-Icons in Blender und ortsbezogene Sounds für eine interaktive Stadtvisualisierung in Unity
 - **[UI/UX-Konzept in Figma](https://github.com/alina-shynkarenko/UI-UX-Konzept-Figma)**: klickbarer Prototyp mit Fokus auf User Flows und intuitive Navigation
 
